@@ -1,0 +1,4 @@
+# depslib dependency file v1.0
+1740933562 source:c:\my file\hello world\main.cpp
+	<iostream>
+
